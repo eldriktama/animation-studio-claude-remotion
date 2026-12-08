@@ -3,7 +3,8 @@ name: Import source archive
 on:
   push:
     paths:
-      - "animation-studio-claude-remotion.zip"
+      - ".github/workflows/import-source.yml"
+      - "animation-studio-claude-remotion*.zip"
   workflow_dispatch:
 
 permissions:
@@ -18,14 +19,15 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Extract project source
+      - name: Locate and extract project source
         run: |
-          test -f animation-studio-claude-remotion.zip
+          archive="$(find . -maxdepth 1 -type f -name 'animation-studio-claude-remotion*.zip' -print -quit)"
+          test -n "$archive"
           mkdir -p /tmp/animation-studio-source
-          unzip -oq animation-studio-claude-remotion.zip -d /tmp/animation-studio-source
+          unzip -oq "$archive" -d /tmp/animation-studio-source
           test -d /tmp/animation-studio-source/animation-studio-claude-remotion
           cp -a /tmp/animation-studio-source/animation-studio-claude-remotion/. .
-          rm animation-studio-claude-remotion.zip
+          rm -f animation-studio-claude-remotion*.zip
 
       - name: Commit imported source
         run: |
