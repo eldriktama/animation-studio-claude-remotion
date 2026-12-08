@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { Film, Mic, UploadCloud, WandSparkles, Copy, Clapperboard, CheckCircle2, LoaderCircle, Download, WifiOff } from 'lucide-react';
-type Project = { id:string; title:string; theme:string; script:string; status:string; audioFile?:string; renderUrl?:string; beats:any[]; };
+type Project = { id:string; title:string; theme:string; script:string; status:string; audioFile?:string; renderUrl?:string; error?:string; beats:any[]; };
 const stages = ['Tema','Naskah VO','Audio VO','Render MP4'];
 export default function Home(){
  const [theme,setTheme]=useState(''); const [title,setTitle]=useState(''); const [script,setScript]=useState(''); const [project,setProject]=useState<Project|null>(null); const [audio,setAudio]=useState<File|null>(null); const [busy,setBusy]=useState(false); const [notice,setNotice]=useState(''); const [step,setStep]=useState(0);
