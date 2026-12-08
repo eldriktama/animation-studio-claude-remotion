@@ -1,0 +1,187 @@
+# Specialist Reference Catalog
+
+This is a single Claude skill with supporting specialist playbooks. The files below are reference documents, not separately registered skills.
+
+- **Animated Shorts** (`animated-shorts`): `animated-shorts--animated-shorts.md`
+- **Blender Animation** (`blender-expert-skills`): `blender-expert-skills--blender-animation.md`
+- **Blender Expert** (`blender-expert-skills`): `blender-expert-skills--blender-expert.md`
+- **Blender Geometry Nodes** (`blender-expert-skills`): `blender-expert-skills--blender-geometry-nodes.md`
+- **Blender Grease Pencil** (`blender-expert-skills`): `blender-expert-skills--blender-grease-pencil.md`
+- **Blender Hair** (`blender-expert-skills`): `blender-expert-skills--blender-hair.md`
+- **Blender Hard Surface** (`blender-expert-skills`): `blender-expert-skills--blender-hard-surface.md`
+- **Blender Lighting Rendering** (`blender-expert-skills`): `blender-expert-skills--blender-lighting-rendering.md`
+- **Blender Previs Storyboard** (`blender-expert-skills`): `blender-expert-skills--blender-previs-storyboard.md`
+- **Blender Retopology** (`blender-expert-skills`): `blender-expert-skills--blender-retopology.md`
+- **Blender Rigging** (`blender-expert-skills`): `blender-expert-skills--blender-rigging.md`
+- **Blender Sculpting** (`blender-expert-skills`): `blender-expert-skills--blender-sculpting.md`
+- **Blender Texturing Shading** (`blender-expert-skills`): `blender-expert-skills--blender-texturing-shading.md`
+- **Blender Uv Baking** (`blender-expert-skills`): `blender-expert-skills--blender-uv-baking.md`
+- **Explainer 3D Diorama** (`claude-video-skills`): `claude-video-skills--explainer-3d-diorama.md`
+- **Explainer Big Think** (`claude-video-skills`): `claude-video-skills--explainer-big-think.md`
+- **Explainer Choice Night Story** (`claude-video-skills`): `claude-video-skills--explainer-choice-night-story.md`
+- **Explainer Clean Vector** (`claude-video-skills`): `claude-video-skills--explainer-clean-vector.md`
+- **Explainer Cleo Abram** (`claude-video-skills`): `claude-video-skills--explainer-cleo-abram.md`
+- **Explainer Collage Brand** (`claude-video-skills`): `claude-video-skills--explainer-collage-brand.md`
+- **Explainer Crashcourse** (`claude-video-skills`): `claude-video-skills--explainer-crashcourse.md`
+- **Explainer Dark Parable** (`claude-video-skills`): `claude-video-skills--explainer-dark-parable.md`
+- **Explainer Data Cards** (`claude-video-skills`): `claude-video-skills--explainer-data-cards.md`
+- **Explainer Dossier Editorial** (`claude-video-skills`): `claude-video-skills--explainer-dossier-editorial.md`
+- **Explainer Engine** (`claude-video-skills`): `claude-video-skills--explainer-engine.md`
+- **Explainer Engineering Hud** (`claude-video-skills`): `claude-video-skills--explainer-engineering-hud.md`
+- **Explainer Fable Storybook** (`claude-video-skills`): `claude-video-skills--explainer-fable-storybook.md`
+- **Explainer Flat Character** (`claude-video-skills`): `claude-video-skills--explainer-flat-character.md`
+- **Explainer Glow Story** (`claude-video-skills`): `claude-video-skills--explainer-glow-story.md`
+- **Explainer Gold Studio** (`claude-video-skills`): `claude-video-skills--explainer-gold-studio.md`
+- **Explainer Guardian Dialogue** (`claude-video-skills`): `claude-video-skills--explainer-guardian-dialogue.md`
+- **Explainer Infographics Show** (`claude-video-skills`): `claude-video-skills--explainer-infographics-show.md`
+- **Explainer Isotype Narrative** (`claude-video-skills`): `claude-video-skills--explainer-isotype-narrative.md`
+- **Explainer Kinetic Word Edit** (`claude-video-skills`): `claude-video-skills--explainer-kinetic-word-edit.md`
+- **Explainer Kurzgesagt Style** (`claude-video-skills`): `claude-video-skills--explainer-kurzgesagt-style.md`
+- **Explainer Launch Promo** (`claude-video-skills`): `claude-video-skills--explainer-launch-promo.md`
+- **Explainer Layer Stack** (`claude-video-skills`): `claude-video-skills--explainer-layer-stack.md`
+- **Explainer Line Essay** (`claude-video-skills`): `claude-video-skills--explainer-line-essay.md`
+- **Explainer Lofi Mascot Lines** (`claude-video-skills`): `claude-video-skills--explainer-lofi-mascot-lines.md`
+- **Explainer Map Documentary** (`claude-video-skills`): `claude-video-skills--explainer-map-documentary.md`
+- **Explainer Mark Rober** (`claude-video-skills`): `claude-video-skills--explainer-mark-rober.md`
+- **Explainer Marker Map** (`claude-video-skills`): `claude-video-skills--explainer-marker-map.md`
+- **Explainer Math Race** (`claude-video-skills`): `claude-video-skills--explainer-math-race.md`
+- **Explainer Money News 3D** (`claude-video-skills`): `claude-video-skills--explainer-money-news-3d.md`
+- **Explainer News Noir** (`claude-video-skills`): `claude-video-skills--explainer-news-noir.md`
+- **Explainer Paper Trail** (`claude-video-skills`): `claude-video-skills--explainer-paper-trail.md`
+- **Explainer Phone Chat 3D** (`claude-video-skills`): `claude-video-skills--explainer-phone-chat-3d.md`
+- **Explainer Ps1 Whatif** (`claude-video-skills`): `claude-video-skills--explainer-ps1-whatif.md`
+- **Explainer Psa Reel** (`claude-video-skills`): `claude-video-skills--explainer-psa-reel.md`
+- **Explainer Quote Collage Edit** (`claude-video-skills`): `claude-video-skills--explainer-quote-collage-edit.md`
+- **Explainer Retro Desktop** (`claude-video-skills`): `claude-video-skills--explainer-retro-desktop.md`
+- **Explainer Riddle Cutaway** (`claude-video-skills`): `claude-video-skills--explainer-riddle-cutaway.md`
+- **Explainer Rules Horror 3D** (`claude-video-skills`): `claude-video-skills--explainer-rules-horror-3d.md`
+- **Explainer Saas Ui** (`claude-video-skills`): `claude-video-skills--explainer-saas-ui.md`
+- **Explainer Satire Cartoon** (`claude-video-skills`): `claude-video-skills--explainer-satire-cartoon.md`
+- **Explainer Satire Globe** (`claude-video-skills`): `claude-video-skills--explainer-satire-globe.md`
+- **Explainer School Of Life** (`claude-video-skills`): `claude-video-skills--explainer-school-of-life.md`
+- **Explainer Scifi Whatif** (`claude-video-skills`): `claude-video-skills--explainer-scifi-whatif.md`
+- **Explainer Sim Flight** (`claude-video-skills`): `claude-video-skills--explainer-sim-flight.md`
+- **Explainer Stick Figure** (`claude-video-skills`): `claude-video-skills--explainer-stick-figure.md`
+- **Explainer Stickman Night Choice** (`claude-video-skills`): `claude-video-skills--explainer-stickman-night-choice.md`
+- **Explainer Strike Counter** (`claude-video-skills`): `claude-video-skills--explainer-strike-counter.md`
+- **Explainer Survival Odds** (`claude-video-skills`): `claude-video-skills--explainer-survival-odds.md`
+- **Explainer Survival Scenario** (`claude-video-skills`): `claude-video-skills--explainer-survival-scenario.md`
+- **Explainer Ted Ed** (`claude-video-skills`): `claude-video-skills--explainer-ted-ed.md`
+- **Explainer Twist Tale** (`claude-video-skills`): `claude-video-skills--explainer-twist-tale.md`
+- **Explainer Veritasium** (`claude-video-skills`): `claude-video-skills--explainer-veritasium.md`
+- **Explainer Vox** (`claude-video-skills`): `claude-video-skills--explainer-vox.md`
+- **Explainer Whatif Survival 2D** (`claude-video-skills`): `claude-video-skills--explainer-whatif-survival-2d.md`
+- **Explainer Zeythar Conversations** (`claude-video-skills`): `claude-video-skills--explainer-zeythar-conversations.md`
+- **Fact Music Video** (`claude-video-skills`): `claude-video-skills--fact-music-video.md`
+- **Footage Music Video** (`claude-video-skills`): `claude-video-skills--footage-music-video.md`
+- **Generative Music Video** (`claude-video-skills`): `claude-video-skills--generative-music-video.md`
+- **Vertical Reels** (`claude-video-skills`): `claude-video-skills--vertical-reels.md`
+- **World Briefing Music Video** (`claude-video-skills`): `claude-video-skills--world-briefing-music-video.md`
+- **X Posts News Reel** (`claude-video-skills`): `claude-video-skills--x-posts-news-reel.md`
+- **Explainer Default** (`motion-graphics`): `motion-graphics--explainer-default.md`
+- **Explainer Engaging** (`motion-graphics`): `motion-graphics--explainer-engaging.md`
+- **Explainer High Energy** (`motion-graphics`): `motion-graphics--explainer-high-energy.md`
+- **Motion Broll** (`motion-graphics`): `motion-graphics--motion-broll.md`
+- **Object Separation** (`motion-graphics`): `motion-graphics--object-separation.md`
+- **Sound Effects** (`motion-graphics`): `motion-graphics--sound-effects.md`
+- **Animated Chart** (`motion-graphics-skills`): `motion-graphics-skills--animated-chart.md`
+- **Apple Launch Film** (`motion-graphics-skills`): `motion-graphics-skills--apple-launch-film.md`
+- **Brand Intake** (`motion-graphics-skills`): `motion-graphics-skills--brand-intake.md`
+- **Launch Video** (`motion-graphics-skills`): `motion-graphics-skills--launch-video.md`
+- **Loop Cover** (`motion-graphics-skills`): `motion-graphics-skills--loop-cover.md`
+- **Milestone Reveal** (`motion-graphics-skills`): `motion-graphics-skills--milestone-reveal.md`
+- **Model Showdown** (`motion-graphics-skills`): `motion-graphics-skills--model-showdown.md`
+- **Motion Brief Writer** (`motion-graphics-skills`): `motion-graphics-skills--motion-brief-writer.md`
+- **Motion Effects** (`motion-graphics-skills`): `motion-graphics-skills--motion-effects.md`
+- **Motion Prompt Writer** (`motion-graphics-skills`): `motion-graphics-skills--motion-prompt-writer.md`
+- **Newsletter Promo** (`motion-graphics-skills`): `motion-graphics-skills--newsletter-promo.md`
+- **Reel Export** (`motion-graphics-skills`): `motion-graphics-skills--reel-export.md`
+- **Reference To Motion** (`motion-graphics-skills`): `motion-graphics-skills--reference-to-motion.md`
+- **Title Sequence 3D** (`motion-graphics-skills`): `motion-graphics-skills--title-sequence-3d.md`
+- **Vox Explainer** (`motion-graphics-skills`): `motion-graphics-skills--vox-explainer.md`
+- **Remotion Motion Graphics** (`remotion-skill`): `remotion-skill--remotion-motion-graphics.md`
+- **Audio Edit** (`video-agent`): `video-agent--audio-edit.md`
+- **Captions** (`video-agent`): `video-agent--captions.md`
+- **Color Grade** (`video-agent`): `video-agent--color-grade.md`
+- **Cutting Rhythm** (`video-agent`): `video-agent--cutting-rhythm.md`
+- **Editor** (`video-agent`): `video-agent--editor.md`
+- **Edl Edit** (`video-agent`): `video-agent--edl-edit.md`
+- **Filler Removal** (`video-agent`): `video-agent--filler-removal.md`
+- **Grok Video Edit** (`video-agent`): `video-agent--grok-video-edit.md`
+- **Reframe Social** (`video-agent`): `video-agent--reframe-social.md`
+- **Remotion Graphics** (`video-agent`): `video-agent--remotion-graphics.md`
+- **Video Overlay** (`video-agent`): `video-agent--video-overlay.md`
+- **Video Transitions** (`video-agent`): `video-agent--video-transitions.md`
+- **General Video** (`video-production-skills`): `video-production-skills--general-video.md`
+- **Hyperframes** (`video-production-skills`): `video-production-skills--hyperframes.md`
+- **Hyperframes Animation** (`video-production-skills`): `video-production-skills--hyperframes-animation.md`
+- **Hyperframes Audio** (`video-production-skills`): `video-production-skills--hyperframes-audio.md`
+- **Hyperframes Cli** (`video-production-skills`): `video-production-skills--hyperframes-cli.md`
+- **Hyperframes Core** (`video-production-skills`): `video-production-skills--hyperframes-core.md`
+- **Hyperframes Creative** (`video-production-skills`): `video-production-skills--hyperframes-creative.md`
+- **Hyperframes Keyframes** (`video-production-skills`): `video-production-skills--hyperframes-keyframes.md`
+- **Hyperframes Registry** (`video-production-skills`): `video-production-skills--hyperframes-registry.md`
+- **Media Router** (`video-production-skills`): `video-production-skills--media-router.md`
+- **Media Use** (`video-production-skills`): `video-production-skills--media-use.md`
+- **Product Launch Video** (`video-production-skills`): `video-production-skills--product-launch-video.md`
+- **Talking Head Recut** (`video-production-skills`): `video-production-skills--talking-head-recut.md`
+- **Accessibility Lead** (`vidmoat-skills`): `vidmoat-skills--accessibility-lead.md`
+- **Ad Director** (`vidmoat-skills`): `vidmoat-skills--ad-director.md`
+- **Ad Promo** (`vidmoat-skills`): `vidmoat-skills--ad-promo.md`
+- **Audio Cleanup** (`vidmoat-skills`): `vidmoat-skills--audio-cleanup.md`
+- **Audio Ducking** (`vidmoat-skills`): `vidmoat-skills--audio-ducking.md`
+- **Beat Sync** (`vidmoat-skills`): `vidmoat-skills--beat-sync.md`
+- **Brand Guardian** (`vidmoat-skills`): `vidmoat-skills--brand-guardian.md`
+- **Camera Motion** (`vidmoat-skills`): `vidmoat-skills--camera-motion.md`
+- **Caption Styling** (`vidmoat-skills`): `vidmoat-skills--caption-styling.md`
+- **Captions** (`vidmoat-skills`): `vidmoat-skills--captions.md`
+- **Colour Grade** (`vidmoat-skills`): `vidmoat-skills--colour-grade.md`
+- **Colourist** (`vidmoat-skills`): `vidmoat-skills--colourist.md`
+- **Course Editor** (`vidmoat-skills`): `vidmoat-skills--course-editor.md`
+- **Dead Air Cleanup** (`vidmoat-skills`): `vidmoat-skills--dead-air-cleanup.md`
+- **Doc Storyteller** (`vidmoat-skills`): `vidmoat-skills--doc-storyteller.md`
+- **Editing Glossary** (`vidmoat-skills`): `vidmoat-skills--editing-glossary.md`
+- **Explainer Producer** (`vidmoat-skills`): `vidmoat-skills--explainer-producer.md`
+- **Film Editor** (`vidmoat-skills`): `vidmoat-skills--film-editor.md`
+- **Food Creator** (`vidmoat-skills`): `vidmoat-skills--food-creator.md`
+- **Gaming Editor** (`vidmoat-skills`): `vidmoat-skills--gaming-editor.md`
+- **General Edit** (`vidmoat-skills`): `vidmoat-skills--general-edit.md`
+- **Highlight Reel** (`vidmoat-skills`): `vidmoat-skills--highlight-reel.md`
+- **Interactive Design** (`vidmoat-skills`): `vidmoat-skills--interactive-design.md`
+- **Interactive Sites** (`vidmoat-skills`): `vidmoat-skills--interactive-sites.md`
+- **Interview Editor** (`vidmoat-skills`): `vidmoat-skills--interview-editor.md`
+- **J L Cuts** (`vidmoat-skills`): `vidmoat-skills--j-l-cuts.md`
+- **Layered Motion** (`vidmoat-skills`): `vidmoat-skills--layered-motion.md`
+- **Long To Shorts** (`vidmoat-skills`): `vidmoat-skills--long-to-shorts.md`
+- **Media Sourcing** (`vidmoat-skills`): `vidmoat-skills--media-sourcing.md`
+- **Motion Designer** (`vidmoat-skills`): `vidmoat-skills--motion-designer.md`
+- **Motion Graphics** (`vidmoat-skills`): `vidmoat-skills--motion-graphics.md`
+- **Music Bed** (`vidmoat-skills`): `vidmoat-skills--music-bed.md`
+- **Music Montage** (`vidmoat-skills`): `vidmoat-skills--music-montage.md`
+- **Music Video Editor** (`vidmoat-skills`): `vidmoat-skills--music-video-editor.md`
+- **Narrative Film** (`vidmoat-skills`): `vidmoat-skills--narrative-film.md`
+- **Pacing** (`vidmoat-skills`): `vidmoat-skills--pacing.md`
+- **Podcast Editor** (`vidmoat-skills`): `vidmoat-skills--podcast-editor.md`
+- **Production Motion** (`vidmoat-skills`): `vidmoat-skills--production-motion.md`
+- **Real Estate Editor** (`vidmoat-skills`): `vidmoat-skills--real-estate-editor.md`
+- **Reframing** (`vidmoat-skills`): `vidmoat-skills--reframing.md`
+- **Retention Editor** (`vidmoat-skills`): `vidmoat-skills--retention-editor.md`
+- **Screen Tutorial** (`vidmoat-skills`): `vidmoat-skills--screen-tutorial.md`
+- **Seamless Loop** (`vidmoat-skills`): `vidmoat-skills--seamless-loop.md`
+- **Shortform Strategist** (`vidmoat-skills`): `vidmoat-skills--shortform-strategist.md`
+- **Slideshow Voiceover** (`vidmoat-skills`): `vidmoat-skills--slideshow-voiceover.md`
+- **Sound Designer** (`vidmoat-skills`): `vidmoat-skills--sound-designer.md`
+- **Speed Ramps** (`vidmoat-skills`): `vidmoat-skills--speed-ramps.md`
+- **Split Screen** (`vidmoat-skills`): `vidmoat-skills--split-screen.md`
+- **Talking Head** (`vidmoat-skills`): `vidmoat-skills--talking-head.md`
+- **Targeted Tweak** (`vidmoat-skills`): `vidmoat-skills--targeted-tweak.md`
+- **Text Led Video** (`vidmoat-skills`): `vidmoat-skills--text-led-video.md`
+- **Titles** (`vidmoat-skills`): `vidmoat-skills--titles.md`
+- **Trailer Editor** (`vidmoat-skills`): `vidmoat-skills--trailer-editor.md`
+- **Ugc Creator** (`vidmoat-skills`): `vidmoat-skills--ugc-creator.md`
+- **Video Essayist** (`vidmoat-skills`): `vidmoat-skills--video-essayist.md`
+- **Vidmoat Editing** (`vidmoat-skills`): `vidmoat-skills--vidmoat-editing.md`
+- **Vlog Editor** (`vidmoat-skills`): `vidmoat-skills--vlog-editor.md`
+- **Walkthrough Tour** (`vidmoat-skills`): `vidmoat-skills--walkthrough-tour.md`
+- **Wedding Filmmaker** (`vidmoat-skills`): `vidmoat-skills--wedding-filmmaker.md`
+- **Youtube Editor** (`vidmoat-skills`): `vidmoat-skills--youtube-editor.md`

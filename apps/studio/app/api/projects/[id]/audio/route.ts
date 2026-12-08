@@ -1,0 +1,6 @@
+import { NextRequest,NextResponse } from 'next/server';
+import { mkdir,readFile,writeFile } from 'node:fs/promises';
+import path from 'node:path';
+export const runtime='nodejs';
+const root=path.resolve(process.env.STORAGE_DIR||'../../storage');
+export async function POST(req:NextRequest,{params}:{params:Promise<{id:string}>}){try{const {id}=await params;const dir=path.join(root,'projects',id);const data=JSON.parse(await readFile(path.join(dir,'project.json'),'utf8'));const form=await req.formData();const file=form.get('audio');if(!(file instanceof File))return NextResponse.json({error:'File audio tidak ditemukan.'},{status:400});if(file.size>100*1024*1024)return NextResponse.json({error:'Ukuran audio maksimal 100 MB.'},{status:413});const ext=(file.name.split('.').pop()||'audio').toLowerCase();if(!['mp3','wav','m4a','aac','ogg','webm','mp4'].includes(ext))return NextResponse.json({error:'Format audio tidak didukung.'},{status:415});await mkdir(dir,{recursive:true});const name=`voiceover.${ext}`;await writeFile(path.join(dir,name),Buffer.from(await file.arrayBuffer()));data.audioFile=name;data.status='audio-uploaded';await writeFile(path.join(dir,'project.json'),JSON.stringify(data,null,2));return NextResponse.json(data)}catch{return NextResponse.json({error:'Gagal mengunggah audio.'},{status:404})}}

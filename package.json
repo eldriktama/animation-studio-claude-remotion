@@ -1,0 +1,13 @@
+{
+  "name": "animation-studio-claude-remotion",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/studio", "workers/render"],
+  "scripts": {
+    "dev": "npm run dev --workspace @studio/web",
+    "build": "npm run build --workspace @studio/web",
+    "worker": "npm run start --workspace @studio/render-worker",
+    "typecheck": "npm run typecheck --workspace @studio/web && npm run typecheck --workspace @studio/render-worker"
+  },
+  "engines": { "node": ">=20.11" }
+}

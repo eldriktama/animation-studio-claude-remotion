@@ -1,0 +1,72 @@
+{
+  "project_id": "PRJ_2026_001",
+  "schema_version": "1.0",
+  "title": "Gang Kenanga - Episode 0: Pintu yang Belum Dibuka",
+  "project_type": "social_video_series_episode",
+  "series": {
+    "name": "Gang Kenanga",
+    "format": "antologi",
+    "release_cadence": "harian",
+    "episode_index": 0,
+    "planned_episodes": 11
+  },
+  "audience": "penonton Indonesia pengguna Reels/TikTok/YouTube Shorts",
+  "language": "id",
+  "style_id": "24",
+  "style_name": "Paper Cutout",
+  "container_fps": 24,
+  "effective_fps": 12,
+  "time_base": "1/24",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "duration_seconds": 68,
+  "total_frames": 1632,
+  "audio_sample_rate": 48000,
+  "delivery": {
+    "container": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "subtitles": "burned_in_word_by_word_keyword_highlight",
+    "safe_zone": {
+      "top_pct": 15,
+      "bottom_pct": 20
+    }
+  },
+  "providers": {
+    "image": null,
+    "video": null,
+    "audio": null,
+    "render": "ffmpeg"
+  },
+  "palette": {
+    "night_deep": "#1B2340",
+    "night_mid": "#2F3A66",
+    "lamp_warm": "#F2B84B",
+    "lamp_orange": "#E58A3A",
+    "accent_teal": "#3E7C7A",
+    "text": "#F7F1E3",
+    "keyword": "#FFD24A"
+  },
+  "narrator": {
+    "character_id": "CH01",
+    "description": "siluet bayangan berlentera, wajah tidak ditampilkan, suara tenang dan hangat"
+  },
+  "cta": {
+    "type": "follow",
+    "frame_in": 1080,
+    "frame_out": 1272,
+    "note": "YouTube: ganti teks layar dan caption menjadi subscribe"
+  },
+  "source_documents": [
+    "Naskah produksi Episode 0 (Claude Doc)"
+  ],
+  "assumptions": [
+    "Style 24 Paper Cutout dipilih sebagai default karena cocok dengan arahan potongan kertas 2.5D multiplane dan berbeda dari referensi; ganti dengan ID lain dari STYLE_MATRIX_30 jika ingin.",
+    "Container 24 fps mengikuti registry style; referensi memakai 30 fps. Ubah ke 30 jika platform atau preferensi menghendaki.",
+    "Resolusi 1080x1920 (9:16) untuk Reels, TikTok, YouTube Shorts.",
+    "Durasi 68 detik mengikuti naskah; total_frames 1632.",
+    "Belum ada provider image/video/audio terhubung, jadi produksi berhenti sebelum tahap generasi aset."
+  ],
+  "approved_paid_generation": false
+}

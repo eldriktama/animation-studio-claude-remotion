@@ -1,0 +1,11 @@
+FROM node:20-bookworm-slim
+WORKDIR /app
+COPY package.json ./
+COPY apps/studio/package.json apps/studio/package.json
+COPY workers/render/package.json workers/render/package.json
+RUN npm install
+COPY . .
+RUN npm run build --workspace @studio/web
+ENV NODE_ENV=production
+EXPOSE 3000
+CMD ["npm","run","start","--workspace","@studio/web"]

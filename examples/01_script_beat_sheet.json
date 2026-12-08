@@ -1,0 +1,112 @@
+{
+  "project_id": "PRJ_2026_001",
+  "schema_version": "1.0",
+  "container_fps": 24,
+  "total_frames": 1632,
+  "beats": [
+    {
+      "beat_id": "B01",
+      "label": "Pembuka gang",
+      "frame_in": 0,
+      "frame_out": 144,
+      "summary": "Gang gelap, satu lampu, lentera narator mendekat",
+      "narration": "Di gang ini ada tiga belas rumah. Dan tiga belas kebiasaan yang tidak masuk akal."
+    },
+    {
+      "beat_id": "B02",
+      "label": "Teka-teki 1: warung",
+      "frame_in": 144,
+      "frame_out": 240,
+      "summary": "Warung berlampu terang tanpa pembeli",
+      "narration": "Ada warung yang menyalakan lampu sampai subuh, tanpa satu pun pembeli."
+    },
+    {
+      "beat_id": "B03",
+      "label": "Teka-teki 2: sarapan",
+      "frame_in": 240,
+      "frame_out": 336,
+      "summary": "Dua piring sarapan di depan kamar nomor 7",
+      "narration": "Ada sarapan yang ditaruh tiap pagi di depan kamar kosong."
+    },
+    {
+      "beat_id": "B04",
+      "label": "Teka-teki 3: gerbang",
+      "frame_in": 336,
+      "frame_out": 408,
+      "summary": "Gerbang dikunci tepat jam sembilan",
+      "narration": "Ada gerbang yang dikunci tepat jam sembilan."
+    },
+    {
+      "beat_id": "B05",
+      "label": "Teka-teki 4: surat",
+      "frame_in": 408,
+      "frame_out": 480,
+      "summary": "Tukang pos menaruh surat di tanah kosong",
+      "narration": "Dan ada surat yang diantar ke tanah kosong."
+    },
+    {
+      "beat_id": "B06",
+      "label": "Gunjingan warga",
+      "frame_in": 480,
+      "frame_out": 648,
+      "summary": "Siluet warga berbisik, bayangan membesar",
+      "narration": "Orang bilang mereka aneh. Ada yang bilang gila. Ada yang bilang pesugihan."
+    },
+    {
+      "beat_id": "B07",
+      "label": "Pengakuan narator",
+      "frame_in": 648,
+      "frame_out": 792,
+      "summary": "Narator berhenti di bawah lampu jalan",
+      "narration": "Tapi aku sudah tinggal di sini lebih lama dari siapa pun. Dan aku tahu satu hal."
+    },
+    {
+      "beat_id": "B08",
+      "label": "Jeda sunyi",
+      "frame_in": 792,
+      "frame_out": 840,
+      "summary": "Hening 2 detik, hanya lentera berkedip",
+      "narration": ""
+    },
+    {
+      "beat_id": "B09",
+      "label": "Kalimat inti",
+      "frame_in": 840,
+      "frame_out": 984,
+      "summary": "Zoom ke lentera, siluet empat rumah di dalam cahaya",
+      "narration": "Tidak ada kebiasaan yang benar-benar aneh. Yang ada hanya cerita yang belum kamu dengar."
+    },
+    {
+      "beat_id": "B10",
+      "label": "Janji pintu harian",
+      "frame_in": 984,
+      "frame_out": 1080,
+      "summary": "Balai warga, 13 bingkai, satu foto menyala",
+      "narration": "Setiap hari, satu pintu akan kubukakan untukmu."
+    },
+    {
+      "beat_id": "B11",
+      "label": "Ajakan follow",
+      "frame_in": 1080,
+      "frame_out": 1272,
+      "summary": "Narator mengetuk pintu kayu, tombol follow berubah jadi mengikuti",
+      "narration": "Tapi pintunya hanya terbuka untuk yang sudah mengetuk. Ketuk tombol follow sekarang, supaya kamu tidak ketinggalan pintu pertama."
+    },
+    {
+      "beat_id": "B12",
+      "label": "Teaser Episode 1",
+      "frame_in": 1272,
+      "frame_out": 1464,
+      "summary": "Pintu warung terbuka sedikit, lampu berkedip, siluet menunggu",
+      "narration": "Besok: sebuah lampu yang tak pernah padam. Pertanyaannya sederhana: untuk siapa lampu itu menyala?"
+    },
+    {
+      "beat_id": "B13",
+      "label": "Bingkai berkain",
+      "frame_in": 1464,
+      "frame_out": 1632,
+      "summary": "Kain pada bingkai bergerak, lentera padam",
+      "narration": "Oh, dan bingkai yang satu itu... jangan dibuka dulu."
+    }
+  ]
+}
