@@ -1,0 +1,40 @@
+name: Import source archive
+
+on:
+  push:
+    paths:
+      - "animation-studio-claude-remotion.zip"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Extract project source
+        run: |
+          test -f animation-studio-claude-remotion.zip
+          mkdir -p /tmp/animation-studio-source
+          unzip -oq animation-studio-claude-remotion.zip -d /tmp/animation-studio-source
+          test -d /tmp/animation-studio-source/animation-studio-claude-remotion
+          cp -a /tmp/animation-studio-source/animation-studio-claude-remotion/. .
+          rm animation-studio-claude-remotion.zip
+
+      - name: Commit imported source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No source changes to commit."
+            exit 0
+          fi
+          git commit -m "Import Animation Studio source archive"
+          git push
