@@ -1,17 +1,17 @@
-# Animation Studio — Claude + Remotion
+# Animation Studio — Browser-native 2D + 3D
 
-Mobile-first animation production workspace for Android browsers. Claude's skills direct the creative workflow; the web app stores a project and voice-over; a Remotion worker renders an MP4.
+Free, browser-native animation studio for Android and desktop. Claude is used only to prepare the scenario and storyboard; the static app builds procedural 2D/3D scenes and exports video locally in the browser. The public demo is deployed from `site/` with GitHub Pages.
 
 ## What is included
 
 - `claude-animation-production-director/`: original uploaded master skill and its specialist reference library, preserved.
 - `skills/animation-studio-director/`: studio-specific workflow skill: theme → concept/script → storyboard/assets → VO handoff → Remotion render/QC.
 - `examples/`: the two original JSON production files, preserved as sample preset/project data.
-- `apps/studio/`: Next.js mobile-first PWA-ready web interface and project/audio/render API.
-- `workers/render/`: Remotion composition and BullMQ render worker.
-- `infra/`: Docker Compose for Redis and the two application services.
+- `site/`: standalone browser-first studio (2D/3D procedural preview and client-side MP4 export). This is the current free deployment target.
+- `apps/studio/` and `workers/render/`: earlier Next.js + Remotion server-render MVP scaffold; not required by the free static site.
+- `infra/`: earlier Docker Compose setup; not required by the free static site.
 
-## User workflow
+## Free browser studio\n\nOpen the deployed GitHub Pages site (the URL is printed in the `Deploy free browser studio to GitHub Pages` workflow after its first successful run). Select 2D or 3D, paste a storyboard from Claude, preview the scenes, optionally add a voice-over file, then render and download an MP4. The browser loads FFmpeg WebAssembly on demand for conversion. Rendering consumes the device's CPU and memory; keep the page open until export finishes. No AI image/video/audio API, Redis, VPS, or paid render worker is used by this static version.\n\nThe 3D mode in this initial browser build is a procedural, stylized 3D-look scene renderer, not a full 3D character rigging/animation authoring suite.\n\n## Legacy server MVP workflow
 
 1. In Claude, activate `animation-studio-director` and provide only a theme.
 2. Claude creates concept, copy-ready Indonesian VO script, storyboard and asset prompts.
@@ -40,7 +40,7 @@ npm run worker
 
 Open `http://localhost:3000`. For local worker rendering, set `STORAGE_DIR` to the same shared storage directory for both web and worker processes. The defaults resolve to the repository's `storage/` directory when started from their workspace folders.
 
-## Production deployment
+## Legacy server deployment
 
 Deploy the web app and render worker as separate Node services with:
 
@@ -53,7 +53,7 @@ Deploy the web app and render worker as separate Node services with:
 
 See `docs/architecture.md` and `docs/deployment.md`.
 
-## Important scope and limitations
+## Legacy server MVP limitations
 
 This is a functional MVP scaffold, not a finished commercial production platform. Current Remotion composition animates narrative typography cards and includes the uploaded VO. It does not yet call image/video generation providers, generate original scene artwork, create word-level timestamps, or automatically invoke Claude from the web app. The existing skill generates those creative plans/prompts; provider adapters and a Claude MCP integration are planned follow-on work.
 
