@@ -36,13 +36,12 @@ function World3D({scene}:{scene:number}){
  </ThreeCanvas>;
 }
 const shots=[
- {title:'JENAZAH MINTA IKUT RONDA?!',tag:'KAMPUNG SALAH ALAM',dialogue:'JENAZAH: “Pak, absen ronda dulu. Saya warga sini.”',sub:'Malam itu, keranda mengetuk pos ronda sendiri.'},
- {title:'KTP-NYA MASIH AKTIF',tag:'00:07 · POS RONDA',dialogue:'PAK RT: “Nama?”  JENAZAH: “Slamet. Mati hari Selasa, Pak.”',sub:'PAK RT: “Kalau sudah mati, kenapa masih bayar iuran?”'},
- {title:'MIMI DATANG TERLALU DEKAT',tag:'00:14 · GANG MELATI',dialogue:'MIMI: “Kalau takut, pegangan saja. Tapi jangan pegang masa lalu.”',sub:'Kakinya tertinggal di tikungan. Dia tetap jalan dengan percaya diri.'},
- {title:'MINYAK GORENG BISA MERAMAL',tag:'00:21 · WARUNG MAK EUIS',dialogue:'MAK EUIS: “Minyak ini panas kalau ada yang bohong.”',sub:'Gelembung minyak membentuk wajah Pak RT—dengan mata tertutup.'},
- {title:'DAFTAR WARGA BESOK',tag:'00:28 · PAPAN PENGUMUMAN',dialogue:'UJANG: “Ini daftar warga yang bakal hilang besok!”',sub:'KLIWON: “Jangan dibaca keras-keras. Nanti dia dengar.”'},
- {title:'KERANDA ITU KOSONG',tag:'00:35 · BELAKANG BALAI RT',dialogue:'JENAZAH: “Saya tidak ada di dalam.”  PAK RT: “Lalu siapa yang ikut kita?”',sub:'Di cermin keranda, semua orang terlihat sedang terbaring.'},
- {title:'PAK RT SUDAH MENINGGAL?',tag:'00:42 · PENGUMUMAN TENGAH MALAM',dialogue:'PENGERAS SUARA: “Warga berikutnya: Jabrik bin Sulaiman.”',sub:'KTP Pak RT: meninggal tahun 1998. Besok, giliran siapa?'}
+ {title:'KTP-NYA MASIH AKTIF',tag:'00:03 · POS RONDA',dialogue:'PAK RT: “Nama?”  JENAZAH: “Slamet. Mati hari Selasa, Pak.”',sub:'PAK RT: “Kalau sudah mati, kenapa masih bayar iuran?”'},
+ {title:'MIMI DATANG TERLALU DEKAT',tag:'00:18 · GANG MELATI',dialogue:'MIMI: “Kalau takut, pegangan saja. Tapi jangan pegang masa lalu.”',sub:'Kakinya tertinggal di tikungan. Dia tetap jalan dengan percaya diri.'},
+ {title:'MINYAK GORENG BISA MERAMAL',tag:'00:33 · WARUNG MAK EUIS',dialogue:'MAK EUIS: “Minyak ini panas kalau ada yang bohong.”',sub:'Gelembung minyak membentuk wajah Pak RT—dengan mata tertutup.'},
+ {title:'DAFTAR WARGA BESOK',tag:'00:48 · PAPAN PENGUMUMAN',dialogue:'UJANG: “Ini daftar warga yang bakal hilang besok!”',sub:'KLIWON: “Jangan dibaca keras-keras. Nanti dia dengar.”'},
+ {title:'KERANDA ITU KOSONG',tag:'01:03 · BELAKANG BALAI RT',dialogue:'JENAZAH: “Saya tidak ada di dalam.”  PAK RT: “Lalu siapa yang ikut kita?”',sub:'Di cermin keranda, semua orang terlihat sedang terbaring.'},
+ {title:'PAK RT SUDAH MENINGGAL?',tag:'01:18 · PENGUMUMAN TENGAH MALAM',dialogue:'PENGERAS SUARA: “Warga berikutnya: Jabrik bin Sulaiman.”',sub:'KTP Pak RT: meninggal tahun 1998. Besok, giliran siapa?'}
 ];
 function Kinetic({text,small=false}:{text:string;small?:boolean}){const f=useCurrentFrame();const {fps}=useVideoConfig();const s=spring({frame:f,fps,config:{damping:12}});return <div style={{fontFamily:'Arial Black,Arial,sans-serif',fontWeight:1000,fontSize:small?25:57,lineHeight:.95,letterSpacing:-1,textAlign:'center',color:C.cream,textShadow:'0 5px 0 #17121F, 4px 8px 0 #0008',transform:`scale(${s}) rotate(-2deg)`,maxWidth:'92%',margin:'0 auto'}}>{text}</div>}
 function ComicFX({scene}:{scene:number}){const f=useCurrentFrame();return <AbsoluteFill style={{pointerEvents:'none',backgroundImage:'radial-gradient(#ffffff22 1px,transparent 1px)',backgroundSize:'12px 12px',opacity:.22}}><div style={{position:'absolute',top:0,left:0,right:0,height:300,background:'linear-gradient(180deg,#0B102DCC,transparent)'}}/><div style={{position:'absolute',top:42,right:28,color:C.orange,fontFamily:'Arial Black',fontSize:30,transform:`rotate(${Math.sin(f/4)*4}deg)`,textShadow:'3px 3px #17121F'}}>{scene===0?'!!':scene===5?'?!':'✦'}</div></AbsoluteFill>}
