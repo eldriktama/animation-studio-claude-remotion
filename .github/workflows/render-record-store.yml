@@ -1,36 +1,72 @@
-name: Render Kampung Salah Alam
+name: Render Kampung Salah Alam Episode 01
+
 on:
   push:
+    branches: [main]
     paths:
       - 'workers/render/src/**'
       - 'workers/render/package.json'
+      - 'workers/render/tsconfig.json'
       - 'examples/kampung-salah-alam/**'
       - '.github/workflows/render-record-store.yml'
   workflow_dispatch:
+
 permissions:
   contents: read
+
+concurrency:
+  group: kampung-salah-alam-episode-01
+  cancel-in-progress: false
+
 jobs:
   render:
+    name: Build and render 105-second vertical pilot
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout production source
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: 22
+
       - name: Install workspace dependencies
         run: npm install --no-audit --no-fund
-      - name: Ensure Remotion browser
+
+      - name: Install and verify Remotion browser
         working-directory: workers/render
         run: npx remotion browser ensure
-      - name: Prepare output directory
+
+      - name: Create render output directory
         run: mkdir -p dist
-      - name: Render 105-second vertical anime and 3D pilot
+
+      - name: Render Kampung Salah Alam Episode 01
         working-directory: workers/render
-        run: npx remotion render src/entry.ts KampungSalahAlamE01 ../../dist/kampung-salah-alam-episode-01.mp4 --codec=h264 --pixel-format=yuv420p --crf=18 --concurrency=2
-      - uses: actions/upload-artifact@v4
+        env:
+          REMOTION_LOG: verbose
+        run: >
+          npx remotion render
+          src/entry.ts
+          KampungSalahAlamE01
+          ../../dist/kampung-salah-alam-episode-01.mp4
+          --codec=h264
+          --pixel-format=yuv420p
+          --crf=18
+          --concurrency=2
+          --log=verbose
+
+      - name: Verify MP4 output
+        run: |
+          test -s dist/kampung-salah-alam-episode-01.mp4
+          file dist/kampung-salah-alam-episode-01.mp4
+          ls -lh dist/kampung-salah-alam-episode-01.mp4
+
+      - name: Upload finished MP4
+        uses: actions/upload-artifact@v4
         with:
-          name: kampung-salah-alam-episode-01
+          name: kampung-salah-alam-episode-01-mp4
           path: dist/kampung-salah-alam-episode-01.mp4
           if-no-files-found: error
           retention-days: 30
