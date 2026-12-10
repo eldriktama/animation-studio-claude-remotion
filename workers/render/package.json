@@ -1,6 +1,30 @@
 {
-  "name":"@studio/render-worker","version":"0.1.0","private":true,
-  "scripts":{"start":"tsx src/index.ts","typecheck":"tsc --noEmit"},
-  "dependencies":{"@remotion/bundler":"^4.0.300","@remotion/cli":"^4.0.300","@remotion/renderer":"^4.0.300","bullmq":"^5.58.5","express":"^5.1.0","react":"^19.1.0","react-dom":"^19.1.0","remotion":"^4.0.300"},
-  "devDependencies":{"@types/express":"^5.0.3","@types/node":"^22.15.0","@types/react":"^19.1.0","tsx":"^4.19.0","typescript":"^5.8.3"}
+  "name": "@studio/render-worker",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.300",
+    "@remotion/cli": "^4.0.300",
+    "@remotion/renderer": "^4.0.300",
+    "bullmq": "^5.58.5",
+    "express": "^5.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "remotion": "^4.0.300",
+    "@remotion/three": "^4.0.300",
+    "@remotion/media": "^4.0.300",
+    "three": "^0.179.1",
+    "@react-three/fiber": "^9.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.3"
+  }
 }
