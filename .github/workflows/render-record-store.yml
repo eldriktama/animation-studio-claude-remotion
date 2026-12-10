@@ -16,13 +16,13 @@ permissions:
 
 concurrency:
   group: kampung-salah-alam-episode-01
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   render:
     name: Build and render 105-second vertical pilot
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 20
     steps:
       - name: Checkout production source
         uses: actions/checkout@v4
@@ -44,8 +44,6 @@ jobs:
 
       - name: Render Kampung Salah Alam Episode 01
         working-directory: workers/render
-        env:
-          REMOTION_LOG: verbose
         run: >
           npx remotion render
           src/entry.ts
@@ -54,8 +52,8 @@ jobs:
           --codec=h264
           --pixel-format=yuv420p
           --crf=18
-          --concurrency=2
-          --log=verbose
+          --concurrency=4
+          --log=error
 
       - name: Verify MP4 output
         run: |
