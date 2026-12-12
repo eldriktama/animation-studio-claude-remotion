@@ -1,0 +1,399 @@
+{
+  "project_id": "PRJ_MARKET_ANIMALS_001",
+  "schema_version": "1.0",
+  "title": "Empat Sahabat Bikin Kacau di Pasar",
+  "theme": "Ayam, kucing, anjing, dan burung mengganggu warga saat berbelanja di pasar tradisional yang ramai.",
+  "language": "id",
+  "style_name": "2.5D Paper Cutout Diorama + Kinetic Motion Graphics",
+  "aspect_ratio": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "container_fps": 24,
+  "duration_seconds": 176.93,
+  "total_frames": 4247,
+  "voiceover": {
+    "uploaded_in_chat": true,
+    "filename": "Generated Audio December 12, 2026 - 10_58AM (1).wav",
+    "duration_seconds": 176.93,
+    "format": "WAV",
+    "sample_rate": 24000,
+    "channels": 1,
+    "timing_mode": "proportional",
+    "silence_gaps_detected": 44,
+    "sentence_count": 46
+  },
+  "music_and_sfx": {
+    "status": "pending_render_worker_audio_design",
+    "notes": "VO adalah track utama. Musik komedi ringan dan SFX per aksi perlu ditambahkan di worker; jangan menimpa kejelasan narasi."
+  },
+  "beats": [
+    {
+      "beat_id": "B01",
+      "label": "Adegan 01",
+      "frame_in": 0,
+      "frame_out": 82,
+      "summary": "Establish pasar tradisional yang ramai; warga bergerak pada beberapa lapisan kedalaman.",
+      "narration": "Pagi ini, pasar terlihat ramai seperti biasanya."
+    },
+    {
+      "beat_id": "B02",
+      "label": "Adegan 02",
+      "frame_in": 82,
+      "frame_out": 187,
+      "summary": "Pedagang melayani pembeli; kamera meluncur melewati kios.",
+      "narration": "Para pedagang sibuk melayani pembeli yang datang silih berganti."
+    },
+    {
+      "beat_id": "B03",
+      "label": "Adegan 03",
+      "frame_in": 187,
+      "frame_out": 292,
+      "summary": "Ibu-ibu memilih sayur dan ikan; detail keranjang dan lapak.",
+      "narration": "Ibu-ibu sibuk memilih sayuran, ikan, dan berbagai kebutuhan dapur."
+    },
+    {
+      "beat_id": "B04",
+      "label": "Adegan 04",
+      "frame_in": 292,
+      "frame_out": 409,
+      "summary": "Pasar tetap normal; siluet empat hewan muncul dari ujung gang.",
+      "narration": "Tidak ada yang menyangka hari ini akan menjadi sangat kacau."
+    },
+    {
+      "beat_id": "B05",
+      "label": "Adegan 05",
+      "frame_in": 409,
+      "frame_out": 503,
+      "summary": "Empat sahabat muncul dari balik kios; entrance komedi.",
+      "narration": "Sebab, empat sahabat paling jahil sedang menuju pasar."
+    },
+    {
+      "beat_id": "B06",
+      "label": "Adegan 06",
+      "frame_in": 503,
+      "frame_out": 597,
+      "summary": "Perkenalkan ayam, kucing, anjing, dan burung dalam satu komposisi.",
+      "narration": "Ada seekor ayam, kucing, anjing, dan burung kecil."
+    },
+    {
+      "beat_id": "B07",
+      "label": "Adegan 07",
+      "frame_in": 597,
+      "frame_out": 679,
+      "summary": "Mereka saling memberi isyarat; ekspresi jahil.",
+      "narration": "Mereka bukan sedang mencari teman untuk bermain."
+    },
+    {
+      "beat_id": "B08",
+      "label": "Adegan 08",
+      "frame_in": 679,
+      "frame_out": 772,
+      "summary": "Empat hewan berbaris masuk pasar; judul komik muncul.",
+      "narration": "Mereka sedang merencanakan sebuah petualangan yang sangat konyol."
+    },
+    {
+      "beat_id": "B09",
+      "label": "Adegan 09",
+      "frame_in": 772,
+      "frame_out": 877,
+      "summary": "Kucing mengendus aroma ikan; kamera dolly-in.",
+      "narration": "Semuanya dimulai ketika si kucing mencium aroma ikan segar."
+    },
+    {
+      "beat_id": "B10",
+      "label": "Adegan 10",
+      "frame_in": 877,
+      "frame_out": 971,
+      "summary": "Mata kucing berbinar; ikan berkilau di lapak.",
+      "narration": "Matanya langsung berbinar melihat ikan di lapak pedagang."
+    },
+    {
+      "beat_id": "B11",
+      "label": "Adegan 11",
+      "frame_in": 971,
+      "frame_out": 1065,
+      "summary": "Kucing melompat ke keranjang; speed lines.",
+      "narration": "Tanpa pikir panjang, dia melompat menuju keranjang ikan."
+    },
+    {
+      "beat_id": "B12",
+      "label": "Adegan 12",
+      "frame_in": 1065,
+      "frame_out": 1158,
+      "summary": "Pedagang terkejut; ekspresi melotot dan tanda seru.",
+      "narration": "Pedagang terkejut melihat seekor kucing membawa ikan dagangannya."
+    },
+    {
+      "beat_id": "B13",
+      "label": "Adegan 13",
+      "frame_in": 1158,
+      "frame_out": 1252,
+      "summary": "Kucing kabur membawa ikan; tracking shot.",
+      "narration": "Kucing itu langsung kabur sambil membawa hasil curiannya."
+    },
+    {
+      "beat_id": "B14",
+      "label": "Adegan 14",
+      "frame_in": 1252,
+      "frame_out": 1345,
+      "summary": "Anjing mengira ini permainan; mulai mengejar.",
+      "narration": "Anjing melihat kejadian tersebut dan menganggapnya sebagai permainan."
+    },
+    {
+      "beat_id": "B15",
+      "label": "Adegan 15",
+      "frame_in": 1345,
+      "frame_out": 1427,
+      "summary": "Anjing berlari di antara pembeli; parallax crowd.",
+      "narration": "Dia berlari mengejar kucing melewati kerumunan pembeli."
+    },
+    {
+      "beat_id": "B16",
+      "label": "Adegan 16",
+      "frame_in": 1427,
+      "frame_out": 1509,
+      "summary": "Keranjang bergetar; sayuran meloncat dan berhamburan.",
+      "narration": "Keranjang belanja bergetar, sayuran berhamburan ke jalan."
+    },
+    {
+      "beat_id": "B17",
+      "label": "Adegan 17",
+      "frame_in": 1509,
+      "frame_out": 1591,
+      "summary": "Ibu terkejut; reaction graphic.",
+      "narration": "Seorang ibu langsung berteriak melihat belanjaannya berantakan."
+    },
+    {
+      "beat_id": "B18",
+      "label": "Adegan 18",
+      "frame_in": 1591,
+      "frame_out": 1661,
+      "summary": "Keributan meluas; kamera whip-pan ke kios sayur.",
+      "narration": "Namun, keributan ternyata baru saja dimulai."
+    },
+    {
+      "beat_id": "B19",
+      "label": "Adegan 19",
+      "frame_in": 1661,
+      "frame_out": 1767,
+      "summary": "Ayam mengejar pedagang; side tracking.",
+      "narration": "Si ayam ikut beraksi dengan mengejar seorang pedagang sayuran."
+    },
+    {
+      "beat_id": "B20",
+      "label": "Adegan 20",
+      "frame_in": 1767,
+      "frame_out": 1860,
+      "summary": "Ayam mengepakkan sayap; feather burst dan debu.",
+      "narration": "Ayam itu berlari sambil mengepakkan sayapnya dengan heboh."
+    },
+    {
+      "beat_id": "B21",
+      "label": "Adegan 21",
+      "frame_in": 1860,
+      "frame_out": 1954,
+      "summary": "Pedagang menghindar; tomat jatuh dari meja.",
+      "narration": "Pedagang berusaha menghindar, tetapi malah menjatuhkan beberapa tomat."
+    },
+    {
+      "beat_id": "B22",
+      "label": "Adegan 22",
+      "frame_in": 1954,
+      "frame_out": 2047,
+      "summary": "Tomat menggelinding melintasi foreground; motion streak.",
+      "narration": "Tomat berguling ke segala arah seperti bola pingpong."
+    },
+    {
+      "beat_id": "B23",
+      "label": "Adegan 23",
+      "frame_in": 2047,
+      "frame_out": 2118,
+      "summary": "Warga bingung; beberapa kepala menoleh bersamaan.",
+      "narration": "Warga pasar mulai panik sekaligus kebingungan."
+    },
+    {
+      "beat_id": "B24",
+      "label": "Adegan 24",
+      "frame_in": 2118,
+      "frame_out": 2211,
+      "summary": "Burung mengamati dari atap kios; high-angle shot.",
+      "narration": "Dari atas atap kios, burung kecil mengamati semuanya."
+    },
+    {
+      "beat_id": "B25",
+      "label": "Adegan 25",
+      "frame_in": 2211,
+      "frame_out": 2317,
+      "summary": "Burung melihat roti di meja; push-in ke keranjang.",
+      "narration": "Dia melihat keranjang makanan yang terbuka di sebuah meja."
+    },
+    {
+      "beat_id": "B26",
+      "label": "Adegan 26",
+      "frame_in": 2317,
+      "frame_out": 2398,
+      "summary": "Burung menyambar roti; swoosh trail.",
+      "narration": "Burung itu langsung terbang mengambil sepotong roti."
+    },
+    {
+      "beat_id": "B27",
+      "label": "Adegan 27",
+      "frame_in": 2398,
+      "frame_out": 2480,
+      "summary": "Pemilik masih memegang roti; tarik-menarik lucu.",
+      "narration": "Tetapi, roti tersebut ternyata masih dipegang pemiliknya."
+    },
+    {
+      "beat_id": "B28",
+      "label": "Adegan 28",
+      "frame_in": 2480,
+      "frame_out": 2574,
+      "summary": "Roti tertarik ke dua arah; comic impact.",
+      "narration": "Terjadilah tarik-menarik roti paling konyol sepanjang sejarah pasar."
+    },
+    {
+      "beat_id": "B29",
+      "label": "Adegan 29",
+      "frame_in": 2574,
+      "frame_out": 2668,
+      "summary": "Kucing bersembunyi di balik keranjang; mata mengintip.",
+      "narration": "Sementara itu, kucing bersembunyi di balik tumpukan keranjang."
+    },
+    {
+      "beat_id": "B30",
+      "label": "Adegan 30",
+      "frame_in": 2668,
+      "frame_out": 2749,
+      "summary": "Anjing menabrak gerobak buah; camera shake.",
+      "narration": "Anjing malah tidak sengaja menabrak gerobak buah."
+    },
+    {
+      "beat_id": "B31",
+      "label": "Adegan 31",
+      "frame_in": 2749,
+      "frame_out": 2831,
+      "summary": "Buah-buahan melayang dan berhamburan; burst warna.",
+      "narration": "Buah-buahan berhamburan dan membuat semua orang terkejut."
+    },
+    {
+      "beat_id": "B32",
+      "label": "Adegan 32",
+      "frame_in": 2831,
+      "frame_out": 2925,
+      "summary": "Empat hewan berkumpul di tengah pasar; orbit camera.",
+      "narration": "Empat sahabat itu akhirnya berkumpul di tengah pasar."
+    },
+    {
+      "beat_id": "B33",
+      "label": "Adegan 33",
+      "frame_in": 2925,
+      "frame_out": 3007,
+      "summary": "Mereka berpura-pura tidak bersalah; deadpan hold.",
+      "narration": "Mereka saling memandang seolah tidak terjadi apa-apa."
+    },
+    {
+      "beat_id": "B34",
+      "label": "Adegan 34",
+      "frame_in": 3007,
+      "frame_out": 3100,
+      "summary": "Pedagang mengepung dari berbagai arah; overhead composition.",
+      "narration": "Para pedagang mulai mengepung mereka dari berbagai arah."
+    },
+    {
+      "beat_id": "B35",
+      "label": "Adegan 35",
+      "frame_in": 3100,
+      "frame_out": 3182,
+      "summary": "Ayam tersangkut keranjang; kaki bergerak panik.",
+      "narration": "Ayam mencoba kabur, tetapi malah tersangkut keranjang."
+    },
+    {
+      "beat_id": "B36",
+      "label": "Adegan 36",
+      "frame_in": 3182,
+      "frame_out": 3276,
+      "summary": "Kucing menjatuhkan ikan; anjing pura-pura melihat langit.",
+      "narration": "Kucing menjatuhkan ikan, sementara anjing pura-pura tidak tahu."
+    },
+    {
+      "beat_id": "B37",
+      "label": "Adegan 37",
+      "frame_in": 3276,
+      "frame_out": 3370,
+      "summary": "Burung membawa roti sisa; ekspresi polos.",
+      "narration": "Burung kecil masih sibuk membawa sisa roti curiannya."
+    },
+    {
+      "beat_id": "B38",
+      "label": "Adegan 38",
+      "frame_in": 3370,
+      "frame_out": 3451,
+      "summary": "Warga menangkap empat hewan; aksi melambat dan freeze.",
+      "narration": "Akhirnya, keempat hewan itu berhasil ditangkap warga."
+    },
+    {
+      "beat_id": "B39",
+      "label": "Adegan 39",
+      "frame_in": 3451,
+      "frame_out": 3533,
+      "summary": "Keempatnya mulai membantu membereskan pasar; montage.",
+      "narration": "Mereka harus membantu membereskan seluruh kekacauan pasar."
+    },
+    {
+      "beat_id": "B40",
+      "label": "Adegan 40",
+      "frame_in": 3533,
+      "frame_out": 3650,
+      "summary": "Ayam mengumpulkan tomat, anjing menarik gerobak, kucing menata ikan.",
+      "narration": "Ayam mengumpulkan tomat, anjing menarik gerobak, dan kucing menyusun ikan."
+    },
+    {
+      "beat_id": "B41",
+      "label": "Adegan 41",
+      "frame_in": 3650,
+      "frame_out": 3744,
+      "summary": "Burung mengembalikan makanan; roti kembali ke pemilik.",
+      "narration": "Burung kecil membantu dengan mengembalikan makanan yang diambilnya."
+    },
+    {
+      "beat_id": "B42",
+      "label": "Adegan 42",
+      "frame_in": 3744,
+      "frame_out": 3838,
+      "summary": "Pasar kembali ramai; warga tertawa dan suasana hangat.",
+      "narration": "Pasar kembali ramai, tetapi kali ini semuanya tertawa."
+    },
+    {
+      "beat_id": "B43",
+      "label": "Adegan 43",
+      "frame_in": 3838,
+      "frame_out": 3943,
+      "summary": "Empat hewan berdiri bersama; pose sahabat.",
+      "narration": "Ternyata, empat sahabat ini memang punya cara bermain unik."
+    },
+    {
+      "beat_id": "B44",
+      "label": "Adegan 44",
+      "frame_in": 3943,
+      "frame_out": 4060,
+      "summary": "Closing graphic: jangan belanja bersama mereka.",
+      "narration": "Namun, satu hal pasti, jangan pernah membawa mereka belanja bersama!"
+    },
+    {
+      "beat_id": "B45",
+      "label": "Adegan 45",
+      "frame_in": 4060,
+      "frame_out": 4165,
+      "summary": "CTA follow muncul sebagai sticker motion graphic.",
+      "narration": "Kalau kamu tertawa melihat ulah mereka, jangan lupa follow!"
+    },
+    {
+      "beat_id": "B46",
+      "label": "Adegan 46",
+      "frame_in": 4165,
+      "frame_out": 4247,
+      "summary": "Teaser petualangan berikutnya; empat hewan berlari keluar frame.",
+      "narration": "Karena petualangan empat sahabat ini belum berakhir!"
+    }
+  ]
+}
